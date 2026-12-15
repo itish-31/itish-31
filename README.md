@@ -10,9 +10,8 @@
 <img src="assets/banner.svg" alt="ITISH MARIMUTHU, ARTIFICAL INTELLIGENCE & MACHINE LEARNING DEVELOPER" width="100%"/>
 
 <a href="https://github.com/itish-31">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=3200&pause=900&color=B8860B&center=true&vCenter=true&width=720&lines=Building+NLP+pipelines+%26+ML+models+%E2%9C%A8;Google+Student+Ambassador+%F0%9F%8C%9F;Red+Hat+OpenShift+Certified+%F0%9F%8F%85;Turning+messy+text+into+golden+insight" alt="Typing intro" />
-</a>
-
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=3000&pause=900&color=B8860B&center=true&vCenter=true&width=720&lines=Google+Student+Ambassador+%F0%9F%8C%9F;Campus+Crew+Ambassador+%F0%9F%8E%93;Claude+Developer+Community+%F0%9F%A4%96;OpenAI+%F0%9F%92%A1;GeeksforGeeks+%F0%9F%92%BB;HackerRank+%F0%9F%8F%86" alt="Google Student Ambassador, Campus Crew Ambassador, Claude Developer Community, OpenAI, GeeksforGeeks, HackerRank" />
+</a>  ?
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-C8960C?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=FFF8DC)](https://www.linkedin.com/in/itish-837659373/)
@@ -53,8 +52,15 @@
 
 ## 👋 About Me
 
-I'm a 20-year-old **AI & Machine Learning engineer** who builds NLP pipelines, machine learning models and Streamlit apps in Python, from PDF text extraction and spaCy entity recognition to Gemini API integrations and classification model tuning. I solve algorithmic problems for fun (**70+ DSA problems, 23 on LeetCode**) and teach what I learn as a **Google Student Ambassador**.
+About Me
 
+20 year old Computer Science Engineer focused on intelligent technologies and practical innovation.
+- AI and Machine Learning Developer
+- Building intelligent agents, models and real world solutions
+- Exploring Agentic AI and emerging technologies
+- Google Student Ambassador and Campus Crew Ambassador
+- OpenAI and GeeksforGeeks project contributor
+- Driven by curiosity, creativity and continuous learning
 ---
 
 ## 📈 Impact at a Glance
