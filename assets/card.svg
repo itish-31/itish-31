@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 760 360" width="760" height="360" role="img" aria-label="itish at github profile card">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#FFF8DC"/>
+      <stop offset="1" stop-color="#FFEFA8"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F7DC6F"/>
+      <stop offset="0.5" stop-color="#D4AF37"/>
+      <stop offset="1" stop-color="#F7DC6F"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="c"><rect x="0" y="0" width="760" height="360" rx="18"/></clipPath>
+    <g id="s"><path d="M0,-9 L2.5,-2.5 L9,0 L2.5,2.5 L0,9 L-2.5,2.5 L-9,0 L-2.5,-2.5 Z" fill="#FFFFFF" stroke="#D4AF37" stroke-width="0.8"/></g>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="760" height="360" fill="url(#card)"/>
+    <rect width="760" height="38" fill="url(#bar)"/>
+    <circle cx="24" cy="19" r="6" fill="#FFFFFF"/><circle cx="46" cy="19" r="6" fill="#FFF4C2"/><circle cx="68" cy="19" r="6" fill="#FFE27A"/>
+    <text x="380" y="25" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#5C4400">README.md  ~/itish-31</text>
+    <rect x="-220" y="0" width="200" height="360" fill="url(#shine)" transform="skewX(-18)">
+      <animate attributeName="x" values="-260;900" dur="6s" repeatCount="indefinite"/>
+    </rect>
+
+    <g font-family="Consolas, 'Courier New', monospace" font-size="16" fill="#6B4E00">
+      <text x="32" y="74" font-size="20" font-weight="700" fill="#B8860B">itish<tspan fill="#8A6200">@</tspan>github</text>
+      <line x1="32" y1="84" x2="728" y2="84" stroke="#D4AF37" stroke-width="1.5" stroke-dasharray="2 5"/>
+
+      <text x="32" y="112" fill="#A07A10">Name</text>       <text x="190" y="112" font-weight="700">Itish Marimuthu</text>
+      <text x="32" y="136" fill="#A07A10">Role</text>       <text x="190" y="136" font-weight="700">AI &amp; ML Engineer</text>
+      <text x="32" y="160" fill="#A07A10">Age</text>        <text x="190" y="160" font-weight="700">20</text>
+      <text x="32" y="184" fill="#A07A10">Location</text>   <text x="190" y="184" font-weight="700">Pune, Maharashtra, India</text>
+      <text x="32" y="208" fill="#A07A10">Languages</text>  <text x="190" y="208" font-weight="700">Python · Java · C++ · SQL</text>
+      <text x="32" y="232" fill="#A07A10">Focus</text>      <text x="190" y="232" font-weight="700">NLP · Agentic AI · Computer Vision</text>
+      <text x="32" y="256" fill="#A07A10">CGPA</text>       <text x="190" y="256" font-weight="700">9.11 / 10</text>
+      <text x="32" y="280" fill="#A07A10">SGPA</text>       <text x="190" y="280" font-weight="700">9.71 / 10</text>
+
+      <line x1="32" y1="298" x2="728" y2="298" stroke="#D4AF37" stroke-width="1.5" stroke-dasharray="2 5"/>
+      <text x="32" y="326" fill="#A07A10">About</text>
+      <text x="190" y="326" font-style="italic" fill="#7A5C00">Gold is not found, it is refined, one commit at a time.</text>
+    </g>
+
+    <use xlink:href="#s" x="700" y="120"><animate attributeName="opacity" values="0;1;0" dur="2.4s" repeatCount="indefinite"/></use>
+    <use xlink:href="#s" x="660" y="214"><animate attributeName="opacity" values="0;1;0" dur="2.9s" begin="0.8s" repeatCount="indefinite"/></use>
+    <use xlink:href="#s" x="718" y="262"><animate attributeName="opacity" values="0;1;0" dur="2.2s" begin="1.4s" repeatCount="indefinite"/></use>
+    <use xlink:href="#s" x="560" y="96"><animate attributeName="opacity" values="0;1;0" dur="3.1s" begin="0.3s" repeatCount="indefinite"/></use>
+  </g>
+  <rect x="1.5" y="1.5" width="757" height="357" rx="17" fill="none" stroke="#D4AF37" stroke-width="3"/>
+</svg>
